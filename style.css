@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090912;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVIGATION */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #10101c;
+    border-bottom: 1px solid #29213b;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #ad72ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bd82ff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+    linear-gradient(90deg, #090912 10%, rgba(9,9,18,0.65)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #bd82ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span,
+.featured h2 span {
+    color: #b477ff;
+}
+
+.description {
+    color: #c5c0d1;
+    font-size: 17px;
+    max-width: 480px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #9b55ef;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #b477ff;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #7934d0;
+    transform: translateY(-3px);
+}
+
+.secondary-btn:hover {
+    background: #9b55ef;
+}
+
+/* FEATURED SECTION */
+
+.featured {
+    text-align: center;
+    padding: 85px 7%;
+}
+
+.featured h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #aaa4ba;
+    margin-bottom: 40px;
+}
+
+.photo-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.photo {
+    background: #171526;
+    border: 1px solid #302442;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.photo:hover {
+    transform: translateY(-8px);
+    border-color: #ad72ff;
+    box-shadow: 0 10px 30px #8c48d533;
+}
+
+.photo img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.photo h3 {
+    padding: 17px;
+    font-size: 19px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #10101c;
+    border-top: 1px solid #29213b;
+    padding: 35px 15px;
+    color: #aaa4ba;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+footer h2 span {
+    color: #ad72ff;
+}
+
+footer p {
+    margin: 7px;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .photo-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured h2 {
+        font-size: 29px;
+    }
+}
